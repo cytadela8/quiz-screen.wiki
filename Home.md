@@ -1,6 +1,7 @@
 Welcome to the quiz-screen wiki!
 
 ###API
+Dane udostępnianie w formacie JSON bez autoryzacj pod `api/get_status`:
 ```
 {
 	stan_drozyn: [{nazwa: "asa", punkty: 10}, ...],
